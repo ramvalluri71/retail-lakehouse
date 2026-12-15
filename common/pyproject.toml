@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retail-common"
+version = "0.1.0"
+description = "Mock data generator and shared PySpark transforms for the retail lakehouse"
+requires-python = ">=3.10"
+dependencies = [] #(empty: Spark is provided by Databricks, Glue and EMR at runtime)
+
+[project.optional-dependencies]
+dev = ["pyspark==3.5.3", "pytest>=8", "boto3", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"] #which tells setuptools your code lives under src/
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

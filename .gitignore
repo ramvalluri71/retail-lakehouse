@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.databricks/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+infra/terraform/**/build/
+landing/
+.DS_Store
+.vscode/
